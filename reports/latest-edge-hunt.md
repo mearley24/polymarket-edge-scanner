@@ -1,5 +1,5 @@
 # Polymarket same-venue edge hunt
-_generated: 2026-12-10T04:59:05+00:00_
+_generated: 2026-12-11T07:03:09+00:00_
 
 Active markets scanned: 100 across 4 events.
 Min edge: **0.3%**, min orderbook depth: **5.0 shares** per leg.
