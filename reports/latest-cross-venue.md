@@ -1,5 +1,5 @@
 # Cross-venue (Polymarket × Kalshi) arb scan
-_generated: 2026-11-09T23:22:52Z_
+_generated: 2026-12-19T18:16:04Z_
 
 - series scanned: `KXNHLGAME, KXNBAGAME, KXMLBGAME`
 - min similarity: 0.3
@@ -10,7 +10,7 @@ _generated: 2026-11-09T23:22:52Z_
 
 | sim | poly side | kalshi side | poly ask | kalshi ask | total + fees | net edge % | poly question | kalshi title |
 |---|---|---|---|---|---|---|---|---|
-| 0.50 | Liam Broady | no | $0.0900 | $0.3300 | $0.4251 | +57.49% | Matsuyama: Billy Harris vs Liam Broady | Tampa Bay wins |
+| 0.47 | Edmonton Oilers | no | $0.5200 | $0.4400 | $0.9748 | +2.52% | Utah vs. Edmonton Oilers | Edmonton wins |
 
 ## Verdict
 1 matched pair(s) with after-fee edge ≥ 0.5%.
